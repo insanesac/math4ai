@@ -1,6 +1,6 @@
 # Math4AI: Mathematics Foundations for Artificial Intelligence
 
-A comprehensive, structured learning path covering all essential mathematical foundations for AI and machine learning. This curriculum is designed as a progressive 6-phase journey from basic linear algebra to advanced mathematical concepts used in modern AI.
+A six-phase, notebook-based learning path for the mathematics behind machine learning, computer vision and language models. Start with linear algebra, progress through probability and optimization, then apply the mathematics to vision and Transformers. Each phase includes its own dependencies and notebook material.
 
 ## 🎯 Learning Path Overview
 
@@ -163,7 +163,7 @@ We welcome contributions! Ways to help:
 
 ## ⚖️ License
 
-This educational content is provided under MIT License - feel free to use, modify, and distribute for educational purposes.
+The existing README identifies the educational content as MIT-licensed. A standalone license file was not found in this checkout; no new license is granted by this documentation update.
 
 ## 🌟 Acknowledgments
 
